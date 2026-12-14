@@ -2,6 +2,24 @@
 
 All notable changes to this project will be documented in this file.
 
+## Version 2.0.0
+
+### Breaking Changes
+
+- Raised the minimum supported Node.js version from 18 to 22.23.5 (#169).
+
+### Security
+
+- Updated `axios` (1.16.0 → 1.22.0) and `follow-redirects` (1.16.0 → 1.16.3) (#152, #166, #168, #171, #174).
+- Updated `glob` (11.1.0 → 14.0.9) and its `minimatch` dependency (10.2.5 → 11.0.8) (#170, #173).
+- Updated `brace-expansion` to 1.1.22, 2.1.8, and 5.1.4 and `js-yaml` to 3.15.3 and 4.3.3 (#159, #160, #167, #173).
+- Updated `@babel/core` to 7.29.7 and `cross-spawn` to 7.1.2 (#161, #173).
+
+### Maintenance
+
+- Pinned local development and GitHub Actions to Node.js 24.22.3 and updated `actions/setup-node` to 7.2.0 (#169, #172).
+- Updated the GitLab SAST template reference (#158).
+
 ## Version 1.0.1
 
 ### Changed
