@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## Version 2.0.0
 
-### Changed
+### Breaking Changes
 
 - Raised the minimum supported Node.js version from 18 to 22.23.5 (#169).
 
